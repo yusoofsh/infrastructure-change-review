@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "file": ".github/workflows/ci.yml",
+      "rule": "yaml-syntax",
+      "fingerprint": "10eb933afea04a6a",
+      "context": "2955fcb0d1a409c6",
+      "occurrence": 0,
+      "message": "could not parse as YAML: mapping values are not allowed in this context"
+    }
+  ]
+}
