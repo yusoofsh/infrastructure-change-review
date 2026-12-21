@@ -21,7 +21,7 @@ jobs:
     environment:
       name: cloudflare-production
     env:
-      CI: 'true'
+      CI: "true"
 
     steps:
       - name: Checkout

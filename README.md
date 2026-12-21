@@ -77,12 +77,12 @@ are read only from GitHub Actions secrets and are never stored in the repository
 ## Locked fixture summary
 
 | Classification | Count |
-| --- | ---: |
-| Create | 0 |
-| Update | 7 |
-| Replace | 2 |
-| Delete | 0 |
-| No-op | 3 |
+| -------------- | ----: |
+| Create         |     0 |
+| Update         |     7 |
+| Replace        |     2 |
+| Delete         |     0 |
+| No-op          |     3 |
 
 The separate review policy supplies synthetic organization context such as critical resource
 addresses, minimum capacity, private application CIDR, and relative compute weights.
