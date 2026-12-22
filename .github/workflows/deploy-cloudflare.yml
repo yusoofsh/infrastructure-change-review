@@ -56,7 +56,7 @@ jobs:
           fi
 
           if ! ./node_modules/.bin/wrangler pages project list --json \
-            | jq -e 'any(.[]; .name == "infrastructure-change-review")' \
+            | jq -e 'any(.[]; ."Project Name" == "infrastructure-change-review")' \
             > /dev/null; then
             echo "::error title=Cloudflare project missing::Create infrastructure-change-review with production branch main, then rerun."
             exit 1
